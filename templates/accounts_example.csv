@@ -1,0 +1,3 @@
+﻿entity,name,regime,requirement,resource,restricted
+INS,Example insurance entity,CASS 5,100000,99000,true
+CORP,Example corporate entity,Own funds,0,500000,false

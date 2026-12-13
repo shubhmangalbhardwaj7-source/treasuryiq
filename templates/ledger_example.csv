@@ -1,0 +1,5 @@
+﻿ledger_id,entity,account,reference,date,amount_pence,beneficiary
+L1,INS,INS-01,R1,2026-12-01,-10000,P1
+L2,INS,INS-01,R2,2026-12-01,25000,P2
+L3,INS,INS-01,R3,2026-12-01,-8000,P3
+L4,INS,INS-01,R4,2026-12-01,9000,P4
